@@ -1,0 +1,21 @@
+{
+    "name": "RakAman.id",
+    "short_name": "RakAman",
+    "description": "Asisten Digital untuk Kelola Masa Simpan Produkmu",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#f0fdf9",
+    "theme_color": "#10b981",
+    "orientation": "portrait-primary",
+    "lang": "id",
+    "categories": ["lifestyle", "utilities"],
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
